@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-09-29T15:47:28.746033" rpa="false" schemaversion="5">
+<suite id="s1" name="CompleteTestSuite" source="C:\Users\IT Solution\Desktop\Robot Project\Complete Test Suite\CompleteTestSuite.robot">
+<test id="s1-t1" name="Opening a Chrome Incognito window" line="5">
+<kw name="Opening a Chrome Incognito window" owner="OpeningTheBrowser">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-09-29T15:47:29.516903" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x000002340DD22120&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys, selenium.webdriver</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-09-29T15:47:29.516115" elapsed="0.000911"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--incognito</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2025-09-29T15:47:29.517400" elapsed="0.000397"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-09-29T15:47:29.518651" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>${Browser}</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-09-29T15:47:29.518133" elapsed="2.617098"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-09-29T15:47:32.136849" level="INFO">Opening url 'https://dsync-ui.test.dnext-stc.com/'</msg>
+<arg>${DsyncUI_URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-09-29T15:47:32.136206" elapsed="6.041622"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2025-09-29T15:47:38.186185" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.208)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fa711eb5+80197]
+	GetHandleVerifier [0x0x7ff6fa711f10+80288]
+	(No symbol) [0x0x7ff6fa4902fa]
+	(No symbol) [0x0x7ff6fa4682a1]
+	(No symbol) [0x0x7ff6fa51799e]
+	(No symbol) [0x0x7ff6fa538132]
+	(No symbol) [0x0x7ff6fa510153]
+	(No symbol) [0x0x7ff6fa4d8b02]
+	(No symbol) [0x0x7ff6fa4d98d3]
+	GetHandleVerifier [0x0x7ff6fa9ce83d+2949837]
+	GetHandleVerifier [0x0x7ff6fa9c8c6a+2926330]
+	GetHandleVerifier [0x0x7ff6fa9e86c7+3055959]
+	GetHandleVerifier [0x0x7ff6fa72cfee+191102]
+	GetHandleVerifier [0x0x7ff6fa7350af+224063]
+	GetHandleVerifier [0x0x7ff6fa71af64+117236]
+	GetHandleVerifier [0x0x7ff6fa71b119+117673]
+	GetHandleVerifier [0x0x7ff6fa7010a8+11064]
+	BaseThreadInitThunk [0x0x7fff1c16e8d7+23]
+	RtlUserThreadStart [0x0x7fff1cf68d9c+44]
+</msg>
+<msg time="2025-09-29T15:47:38.188474" level="FAIL">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.208)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fa711eb5+80197]
+	GetHandleVerifier [0x0x7ff6fa711f10+80288]
+	(No symbol) [0x0x7ff6fa4902fa]
+	(No symbol) [0x0x7ff6fa4682a1]
+	(No symbol) [0x0x7ff6fa51799e]
+	(No symbol) [0x0x7ff6fa538132]
+	(No symbol) [0x0x7ff6fa510153]
+	(No symbol) [0x0x7ff6fa4d8b02]
+	(No symbol) [0x0x7ff6fa4d98d3]
+	GetHandleVerifier [0x0x7ff6fa9ce83d+2949837]
+	GetHandleVerifier [0x0x7ff6fa9c8c6a+2926330]
+	GetHandleVerifier [0x0x7ff6fa9e86c7+3055959]
+	GetHandleVerifier [0x0x7ff6fa72cfee+191102]
+	GetHandleVerifier [0x0x7ff6fa7350af+224063]
+	GetHandleVerifier [0x0x7ff6fa71af64+117236]
+	GetHandleVerifier [0x0x7ff6fa71b119+117673]
+	GetHandleVerifier [0x0x7ff6fa7010a8+11064]
+	BaseThreadInitThunk [0x0x7fff1c16e8d7+23]
+	RtlUserThreadStart [0x0x7fff1cf68d9c+44]
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2025-09-29T15:47:38.178428" elapsed="0.197902">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.208)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fa711eb5+80197]
+	GetHandleVerifier [0x0x7ff6fa711f10+80288]
+	(No symbol) [0x0x7ff6fa4902fa]
+	(No symbol) [0x0x7ff6fa4682a1]
+	(No symbol) [0x0x7ff6fa51799e]
+	(No symbol) [0x0x7ff6fa538132]
+	(No symbol) [0x0x7ff6fa510153]
+	(No symbol) [0x0x7ff6fa4d8b02]
+	(No symbol) [0x0x7ff6fa4d98d3]
+	GetHandleVerifier [0x0x7ff6fa9ce83d+2949837]
+	GetHandleVerifier [0x0x7ff6fa9c8c6a+2926330]
+	GetHandleVerifier [0x0x7ff6fa9e86c7+3055959]
+	GetHandleVerifier [0x0x7ff6fa72cfee+191102]
+	GetHandleVerifier [0x0x7ff6fa7350af+224063]
+	GetHandleVerifier [0x0x7ff6fa71af64+117236]
+	GetHandleVerifier [0x0x7ff6fa71b119+117673]
+	GetHandleVerifier [0x0x7ff6fa7010a8+11064]
+	BaseThreadInitThunk [0x0x7fff1c16e8d7+23]
+	RtlUserThreadStart [0x0x7fff1cf68d9c+44]
+</status>
+</kw>
+<kw name="Delete All Cookies" owner="SeleniumLibrary">
+<doc>Deletes all cookies.</doc>
+<status status="NOT RUN" start="2025-09-29T15:47:38.377095" elapsed="0.000143"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Email_TextField}</arg>
+<arg>${TimeOut}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2025-09-29T15:47:38.377723" elapsed="0.000142"/>
+</kw>
+<status status="FAIL" start="2025-09-29T15:47:29.514351" elapsed="8.864612">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.208)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fa711eb5+80197]
+	GetHandleVerifier [0x0x7ff6fa711f10+80288]
+	(No symbol) [0x0x7ff6fa4902fa]
+	(No symbol) [0x0x7ff6fa4682a1]
+	(No symbol) [0x0x7ff6fa51799e]
+	(No symbol) [0x0x7ff6fa538132]
+	(No symbol) [0x0x7ff6fa510153]
+	(No symbol) [0x0x7ff6fa4d8b02]
+	(No symbol) [0x0x7ff6fa4d98d3]
+	GetHandleVerifier [0x0x7ff6fa9ce83d+2949837]
+	GetHandleVerifier [0x0x7ff6fa9c8c6a+2926330]
+	GetHandleVerifier [0x0x7ff6fa9e86c7+3055959]
+	GetHandleVerifier [0x0x7ff6fa72cfee+191102]
+	GetHandleVerifier [0x0x7ff6fa7350af+224063]
+	GetHandleVerifier [0x0x7ff6fa71af64+117236]
+	GetHandleVerifier [0x0x7ff6fa71b119+117673]
+	GetHandleVerifier [0x0x7ff6fa7010a8+11064]
+	BaseThreadInitThunk [0x0x7fff1c16e8d7+23]
+	RtlUserThreadStart [0x0x7fff1cf68d9c+44]
+</status>
+</kw>
+<tag>Opening a Chrome Incognito window</tag>
+<tag>tag1</tag>
+<status status="FAIL" start="2025-09-29T15:47:29.512510" elapsed="8.868475">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.208)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fa711eb5+80197]
+	GetHandleVerifier [0x0x7ff6fa711f10+80288]
+	(No symbol) [0x0x7ff6fa4902fa]
+	(No symbol) [0x0x7ff6fa4682a1]
+	(No symbol) [0x0x7ff6fa51799e]
+	(No symbol) [0x0x7ff6fa538132]
+	(No symbol) [0x0x7ff6fa510153]
+	(No symbol) [0x0x7ff6fa4d8b02]
+	(No symbol) [0x0x7ff6fa4d98d3]
+	GetHandleVerifier [0x0x7ff6fa9ce83d+2949837]
+	GetHandleVerifier [0x0x7ff6fa9c8c6a+2926330]
+	GetHandleVerifier [0x0x7ff6fa9e86c7+3055959]
+	GetHandleVerifier [0x0x7ff6fa72cfee+191102]
+	GetHandleVerifier [0x0x7ff6fa7350af+224063]
+	GetHandleVerifier [0x0x7ff6fa71af64+117236]
+	GetHandleVerifier [0x0x7ff6fa71b119+117673]
+	GetHandleVerifier [0x0x7ff6fa7010a8+11064]
+	BaseThreadInitThunk [0x0x7fff1c16e8d7+23]
+	RtlUserThreadStart [0x0x7fff1cf68d9c+44]
+</status>
+</test>
+<status status="FAIL" start="2025-09-29T15:47:28.749379" elapsed="9.636801"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">Opening a Chrome Incognito window</stat>
+<stat pass="0" fail="1" skip="0">tag1</stat>
+</tag>
+<suite>
+<stat name="CompleteTestSuite" id="s1" pass="0" fail="1" skip="0">CompleteTestSuite</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-09-29T15:47:38.186185" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.208)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6fa711eb5+80197]
+	GetHandleVerifier [0x0x7ff6fa711f10+80288]
+	(No symbol) [0x0x7ff6fa4902fa]
+	(No symbol) [0x0x7ff6fa4682a1]
+	(No symbol) [0x0x7ff6fa51799e]
+	(No symbol) [0x0x7ff6fa538132]
+	(No symbol) [0x0x7ff6fa510153]
+	(No symbol) [0x0x7ff6fa4d8b02]
+	(No symbol) [0x0x7ff6fa4d98d3]
+	GetHandleVerifier [0x0x7ff6fa9ce83d+2949837]
+	GetHandleVerifier [0x0x7ff6fa9c8c6a+2926330]
+	GetHandleVerifier [0x0x7ff6fa9e86c7+3055959]
+	GetHandleVerifier [0x0x7ff6fa72cfee+191102]
+	GetHandleVerifier [0x0x7ff6fa7350af+224063]
+	GetHandleVerifier [0x0x7ff6fa71af64+117236]
+	GetHandleVerifier [0x0x7ff6fa71b119+117673]
+	GetHandleVerifier [0x0x7ff6fa7010a8+11064]
+	BaseThreadInitThunk [0x0x7fff1c16e8d7+23]
+	RtlUserThreadStart [0x0x7fff1cf68d9c+44]
+</msg>
+</errors>
+</robot>
